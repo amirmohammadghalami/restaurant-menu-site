@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>انار و دود | رستوران ایرانی</title>
+<style>
+:root{--coal:#1f1b1a;--coal2:#2c2624;--cream:#f5ead7;--paper:#fff8eb;--red:#7d1f2b;--gold:#d9a35b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;background:var(--cream);color:var(--coal);line-height:1.9;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+svg{display:block;width:100%;height:auto}
+.wrap{width:min(1100px,100% - 32px);margin-inline:auto}
+header{position:sticky;top:0;z-index:5;background:var(--coal);color:var(--cream)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.logo{font-size:1.4rem;font-weight:800}
+nav{display:flex;gap:24px}
+nav a:hover{color:var(--gold)}
+#burger{display:none;background:none;border:1px solid #fff4;border-radius:8px;color:var(--cream);padding:4px 14px;cursor:pointer}
+section{padding:72px 0}
+h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.45}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:28px;color:var(--red)}
+.dark{background:var(--coal);color:var(--cream)}
+.dark h2{color:var(--gold)}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.grid>*{min-width:0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero p{margin:18px 0 28px;max-width:52ch;color:#e5d8c4}
+.btn{display:inline-block;background:var(--red);color:var(--paper);border:1px solid var(--red);border-radius:8px;padding:10px 26px;cursor:pointer;font-weight:700}
+.btn:hover{background:#99293a}
+.ghost{background:none;border-color:#fff5;margin-inline-start:8px}
+.arch{border-radius:999px 999px 16px 16px;background:var(--red);border:2px solid var(--gold);padding:24% 8% 12%;max-width:420px;width:100%;margin-inline:auto}
+.dish{text-align:center}
+.dish .arch{background:var(--coal);max-width:290px;margin-bottom:16px}
+.dish b{color:var(--red)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs button{background:none;border:1px solid var(--red);border-radius:99px;padding:6px 22px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--red);color:var(--paper)}
+.items{list-style:none;display:grid;gap:4px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.items li{display:flex;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid #7d1f2b33;min-width:0}
+.items svg{width:64px;flex:none;background:var(--coal);border-radius:50%;padding:7px}
+.items div{flex:1;min-width:0}
+.items small{display:block;color:#675a52}
+.price{white-space:nowrap;font-weight:700;color:var(--red)}
+.scene{border-radius:16px;overflow:hidden;margin-bottom:24px}
+.info{background:var(--paper);border-radius:16px 16px 4px 4px;border-top:5px solid var(--red);padding:24px}
+details{border-bottom:1px solid #7d1f2b44;padding:14px 0}
+summary{cursor:pointer;font-weight:700}
+details p{padding-top:8px}
+form{background:var(--paper);color:var(--coal);border-radius:20px;padding:clamp(18px,4vw,36px);max-width:760px}
+form label{display:block;font-weight:700;min-width:0}
+form input,form select{display:block;width:100%;min-width:0;margin-top:4px;padding:10px 12px;border:1px solid #bbaa93;border-radius:8px;background:#fff}
+[aria-invalid=true]{border:2px solid #b3261e!important}
+.err{display:block;color:#b3261e;font-size:.85rem;font-weight:400;min-height:1.6em}
+#ok{margin-top:16px;background:#e3efd9;color:#234416;border-radius:8px;padding:14px}
+footer{background:#151211;color:#cdbfaa;text-align:center;padding:28px 16px}
+@media(max-width:760px){
+#burger{display:block}
+nav{display:none;position:absolute;top:100%;inset-inline:0;background:var(--coal2);flex-direction:column;padding:12px 24px;gap:6px;max-height:calc(100vh - 68px);overflow:auto}
+nav.open{display:flex}
+.hero{grid-template-columns:1fr}
+.hero .arch{max-width:300px}
+section{padding:52px 0}
+.ghost{margin-inline-start:0}
+}
+@media(max-width:420px){.items li{flex-wrap:wrap}.price{width:100%;text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+body,button,input,select,textarea{font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif}
+body{line-height:1.95}
+h1,h2,h3{font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.5}
+</style>
+</head>
+<body>
+
+<svg hidden xmlns="http://www.w3.org/2000/svg">
+<symbol id="kebab" viewBox="0 0 100 100"><ellipse cx="50" cy="58" rx="48" ry="33" fill="#f5ead7"/><ellipse cx="50" cy="56" rx="39" ry="25" fill="#fff8eb"/><ellipse cx="34" cy="57" rx="20" ry="17" fill="#fffdf6"/><ellipse cx="32" cy="52" rx="11" ry="7" fill="#e9a62c"/><path d="M42 72 78 40M54 76 86 48" stroke="#8a4626" stroke-width="10" stroke-linecap="round" stroke-dasharray="7 2"/><circle cx="62" cy="36" r="8" fill="#c73e2c"/><path d="M19 70q10-9 18 2-9 8-18-2" fill="#537a3a"/></symbol>
+<symbol id="stew" viewBox="0 0 100 100"><path d="M6 46h88c-2 26-20 42-44 42S8 72 6 46" fill="#d9a35b"/><ellipse cx="50" cy="46" rx="44" ry="19" fill="#f5ead7"/><ellipse cx="50" cy="47" rx="36" ry="13" fill="#6b2a1c"/><g fill="#b94a32"><circle cx="36" cy="45" r="7"/><circle cx="60" cy="50" r="6"/></g><g fill="#7f9a45"><circle cx="50" cy="43" r="3"/><circle cx="71" cy="45" r="3"/></g><path d="M38 24q-8-8 0-17M55 24q-8-8 0-17" stroke="#f5ead7" stroke-width="3" fill="none"/></symbol>
+<symbol id="salad" viewBox="0 0 100 100"><path d="M8 48h84c-3 24-20 38-42 38S11 72 8 48" fill="#f5ead7"/><g fill="#688d42"><circle cx="30" cy="44" r="15"/><circle cx="62" cy="38" r="18"/><circle cx="78" cy="48" r="11"/></g><g fill="#c73e2c"><circle cx="45" cy="42" r="10"/><circle cx="68" cy="47" r="7"/></g><path d="M14 56h72" stroke="#7d1f2b" stroke-width="4"/></symbol>
+<symbol id="drink" viewBox="0 0 100 100"><path d="M27 22h46l-7 68H34z" fill="#f5ead7"/><path d="M31 40h38l-5 45H36z" fill="#b52d45"/><path d="M56 62 72 6" stroke="#d9a35b" stroke-width="5"/><circle cx="30" cy="24" r="12" fill="#8fae4c"/><path d="M42 52h11v11H42zM50 68h10v10H50z" fill="#fff6"/></symbol>
+<symbol id="sweet" viewBox="0 0 100 100"><ellipse cx="50" cy="74" rx="44" ry="14" fill="#f5ead7"/><path d="M22 70V46h56v24q-28 12-56 0" fill="#e9b84f"/><ellipse cx="50" cy="46" rx="28" ry="11" fill="#f7d77c"/><g fill="#7f9a45"><circle cx="40" cy="45" r="4"/><circle cx="56" cy="49" r="4"/></g><circle cx="57" cy="40" r="5" fill="#a92a3b"/></symbol>
+</svg>
+
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top">انار و دود</a>
+<button id="burger" type="button" aria-expanded="false" aria-controls="nav">☰ منو</button>
+<nav id="nav" aria-label="منوی اصلی"><a href="#about">معرفی</a><a href="#special">پیشنهادها</a><a href="#menu">منو</a><a href="#space">فضا</a><a href="#faq">سوالات</a><a href="#reserve">رزرو میز</a></nav>
+</div>
+</header>
+
+<main id="top">
+<section class="dark" id="about"><div class="wrap hero">
+<div>
+<h1>طعم آتش زغال، سر سفره ایرانی</h1>
+<p>انار و دود جایی است برای کباب تازه روی زغال، خورش‌هایی که آرام جا افتاده‌اند و سفره‌ای که دور آن عجله‌ای نیست. غذاها روزانه و با سبزی و ادویه تازه آماده می‌شوند.</p>
+<a class="btn" href="#reserve">رزرو میز</a> <a class="btn ghost" href="#menu">دیدن منو</a>
+</div>
+<div class="arch"><svg role="img" aria-label="بشقاب چلوکباب"><use href="#kebab"/></svg></div>
+</div></section>
+
+<section id="special"><div class="wrap">
+<h2>پیشنهاد سرآشپز</h2>
+<div class="grid">
+<article class="dish"><div class="arch"><svg aria-hidden="true"><use href="#kebab"/></svg></div><h3>چلوکباب انار و دود</h3><p>کوبیده و برگ با برنج زعفرانی</p><b>۵۸۰٬۰۰۰ تومان</b></article>
+<article class="dish"><div class="arch"><svg aria-hidden="true"><use href="#stew"/></svg></div><h3>فسنجان مرغ</h3><p>گردو و رب انار، پخت آرام</p><b>۴۲۰٬۰۰۰ تومان</b></article>
+<article class="dish"><div class="arch"><svg aria-hidden="true"><use href="#sweet"/></svg></div><h3>شله‌زرد خانگی</h3><p>زعفران، دارچین و خلال پسته</p><b>۱۳۰٬۰۰۰ تومان</b></article>
+</div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+<h2>منوی رستوران</h2>
+<div class="tabs" role="tablist" aria-label="دسته‌های منو"></div>
+<ul class="items" id="panel" role="tabpanel"></ul>
+</div></section>
+
+<section class="dark" id="space"><div class="wrap">
+<h2>فضای رستوران</h2>
+<div class="scene">
+<svg viewBox="0 0 800 340" role="img" aria-label="تصویر سالن با طاق‌ها، چراغ‌های آویز و میزها">
+<path fill="#7d1f2b" d="M0 0h800v340H0z"/>
+<g fill="#2c2624" stroke="#d9a35b" stroke-width="4"><path d="M60 270V140a80 90 0 01160 0v130M320 270V140a80 90 0 01160 0v130M580 270V140a80 90 0 01160 0v130"/></g>
+<path d="M140 0v100M400 0v80M660 0v100" stroke="#f5ead7" stroke-width="2"/>
+<g fill="#d9a35b"><path d="M115 125q25-48 50 0zM375 105q25-48 50 0zM635 125q25-48 50 0z"/></g>
+<path fill="#1f1b1a" d="M0 270h800v70H0z"/>
+<g stroke="#f5ead7" stroke-width="10" fill="none" stroke-linecap="round"><path d="M85 235h110M140 235v70M345 235h110M400 235v70M605 235h110M660 235v70"/><path stroke="#d9a35b" d="M65 205v55h25v45M215 205v55h-25v45M325 205v55h25v45M475 205v55h-25v45M585 205v55h25v45M735 205v55h-25v45"/></g>
+</svg>
+</div>
+<p>سالنی گرم با طاق‌های آجری، نور ملایم و فاصله مناسب میان میزها؛ مناسب دورهمی خانوادگی، قرار دوستانه و جشن‌های کوچک.</p>
+</div></section>
+
+<section id="visit"><div class="wrap">
+<h2>ساعت کاری و نشانی</h2>
+<div class="grid">
+<div class="info"><h3>ساعت کاری</h3><p>هر روز از ۱۲:۰۰ تا ۲۳:۰۰<br>آخرین رزرو: ۲۱:۳۰</p></div>
+<div class="info"><h3>نشانی (فرضی)</h3><p>تهران، خیابان نارنج، کوچه انار، پلاک ۱۲</p></div>
+<div class="info"><h3>تماس (نمایشی)</h3><p><bdi dir="ltr">۰۲۱-۰۰۰۰۰۰۰۰</bdi></p></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>سوالات متداول</h2>
+<details><summary>آیا رزرو میز ضروری است؟</summary><p>نه، اما برای آخر هفته و گروه‌های بزرگ‌تر پیشنهاد می‌شود.</p></details>
+<details><summary>غذای گیاهی دارید؟</summary><p>بله، میرزاقاسمی، کشک بادمجان و سالاد شیرازی در منو هستند. کشک لبنی است.</p></details>
+<details><summary>درباره حساسیت غذایی چه کنم؟</summary><p>پیش از سفارش به همکاران ما اطلاع دهید؛ بعضی غذاها گردو، پسته یا لبنیات دارند.</p></details>
+<details><summary>میز تا چه مدت نگه داشته می‌شود؟</summary><p>تا ۱۵ دقیقه پس از ساعت رزرو.</p></details>
+</div></section>
+
+<section class="dark" id="reserve"><div class="wrap">
+<h2>رزرو میز</h2>
+<form id="form" novalidate>
+<div class="grid" style="gap:8px 20px">
+<label>نام و نام خانوادگی<input name="name" autocomplete="name"><span class="err" id="e-name"></span></label>
+<label>شماره موبایل<input name="phone" type="tel" dir="ltr" autocomplete="tel" placeholder="09123456789"><span class="err" id="e-phone"></span></label>
+<label>تاریخ<select name="date"><option value="">انتخاب کنید</option></select><span class="err" id="e-date"></span></label>
+<label>ساعت<select name="time"><option value="">انتخاب کنید</option></select><span class="err" id="e-time"></span></label>
+<label>تعداد نفر<input name="guests" inputmode="numeric" placeholder="۱ تا ۱۲"><span class="err" id="e-guests"></span></label>
+</div>
+<button class="btn">ثبت درخواست رزرو</button>
+<div id="ok" role="status" hidden></div>
+</form>
+</div></section>
+</main>
+
+<footer><p>رستوران فرضی؛ نمونه طراحی</p></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const nav=$('#nav'),burger=$('#burger');
+function setNav(open){nav.classList.toggle('open',open);burger.setAttribute('aria-expanded',open)}
+burger.onclick=()=>setNav(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.tagName==='A')setNav(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')setNav(false)});
+
+/* [نام, توضیح, قیمت, تصویر] */
+const menu={
+'پیش‌غذا':[['کشک بادمجان','نعناداغ و گردو',190000,'stew'],['میرزاقاسمی','بادمجان دودی، گوجه و سیر',180000,'stew'],['سالاد شیرازی','خیار، گوجه، پیاز و آبغوره',95000,'salad'],['ماست و موسیر','ماست چکیده',80000,'salad']],
+'غذای اصلی':[['چلوکباب کوبیده','دو سیخ با برنج زعفرانی',390000,'kebab'],['جوجه‌کباب','با گوجه کبابی',370000,'kebab'],['قورمه‌سبزی','گوشت، لوبیا و لیمو عمانی',340000,'stew'],['فسنجان مرغ','گردو و رب انار',420000,'stew']],
+'نوشیدنی':[['شربت آلبالو','خنک و ملس',90000,'drink'],['دوغ محلی','با نعنا',60000,'drink'],['شربت سکنجبین','با خیار رنده‌شده',85000,'drink'],['چای زعفرانی','قوری یک‌نفره',70000,'drink']],
+'دسر':[['شله‌زرد','زعفران و دارچین',130000,'sweet'],['بستنی سنتی','پسته و خامه',150000,'sweet'],['فرنی','شیر و گلاب',110000,'sweet'],['باقلوا','چهار تکه',160000,'sweet']]
+};
+const tabs=$('.tabs'),panel=$('#panel'),names=Object.keys(menu);
+function show(i){
+[...tabs.children].forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});
+panel.setAttribute('aria-labelledby','tab'+i);
+panel.innerHTML=menu[names[i]].map(([n,d,p,icon])=>`<li><svg aria-hidden="true"><use href="#${icon}"/></svg><div><strong>${n}</strong><small>${d}</small></div><span class="price">${p.toLocaleString('fa-IR')} تومان</span></li>`).join('');
+}
+names.forEach((n,i)=>{
+const b=document.createElement('button');
+b.type='button';b.id='tab'+i;b.textContent=n;b.setAttribute('role','tab');b.setAttribute('aria-controls','panel');
+b.onclick=()=>show(i);
+b.onkeydown=e=>{const step={ArrowLeft:1,ArrowRight:-1}[e.key];if(step){e.preventDefault();const k=(i+step+names.length)%names.length;show(k);tabs.children[k].focus()}};
+tabs.append(b);
+});
+show(0);
+
+const form=$('#form'),f=form.elements,ok=$('#ok');
+const latin=s=>s.replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).trim();
+for(let i=0;i<30;i++){
+const d=new Date();d.setDate(d.getDate()+i);
+const t=d.toLocaleDateString('fa-IR-u-ca-persian',{weekday:'long',day:'numeric',month:'long'});
+f.date.add(new Option(t,d.toDateString()));
+}
+for(let m=720;m<=1290;m+=30){
+const t=Math.floor(m/60)+':'+String(m%60).padStart(2,'0');
+f.time.add(new Option(t.replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]),t));
+}
+const rules={
+name:v=>v.length>=3?'':'نام را با حداقل ۳ حرف بنویسید.',
+phone:v=>/^09\d{9}$/.test(latin(v))?'':'شماره ۱۱ رقمی و با ۰۹ شروع شود.',
+date:v=>v?'':'تاریخ را انتخاب کنید.',
+time:v=>{
+if(!v)return 'ساعت را انتخاب کنید.';
+const [h,m]=v.split(':'),d=new Date(f.date.value||Date.now()+864e5);d.setHours(h,m,0,0);
+return d>new Date()?'':'این ساعت گذشته است.';
+},
+guests:v=>{const n=Number(latin(v));return Number.isInteger(n)&&n>=1&&n<=12?'':'عددی بین ۱ تا ۱۲ وارد کنید.'}
+};
+function check(k){
+const msg=rules[k](f[k].value.trim());
+$('#e-'+k).textContent=msg;
+f[k].setAttribute('aria-invalid',!!msg);
+f[k].setAttribute('aria-describedby','e-'+k);
+return !msg;
+}
+form.addEventListener('input',e=>{ok.hidden=true;if(e.target.getAttribute('aria-invalid')==='true')check(e.target.name)});
+form.onsubmit=e=>{
+e.preventDefault();
+const bad=Object.keys(rules).filter(k=>!check(k));
+ok.hidden=true;
+if(bad.length){f[bad[0]].focus();return}
+ok.textContent=`${f.name.value.trim()} عزیز، درخواست شما برای ${f.date.selectedOptions[0].text}، ساعت ${f.time.selectedOptions[0].text} ثبت شد. این پیام نمایشی است و رزرو واقعی انجام نشده است.`;
+ok.hidden=false;
+form.reset();
+};
+</script>
+</body>
+</html>
